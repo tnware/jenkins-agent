@@ -1,4 +1,4 @@
-FROM jenkins/inbound-agent:jdk21@sha256:25a3704f7de4d3d0becc441f5683a227556658df1473865ee94c5232355678ab
+FROM jenkins/inbound-agent:jdk21@sha256:2e9657263a6eec5c87f7230e039f4105fc2b61d93e80e2f300a74ca50f79d3a2
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
